@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Past brand work</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f7f5f1;--card:#fff;--ink:#17150f;--mute:#7a746a;--line:#ebe6dd;--acc:#2E7D6F;--accT:rgba(46,125,111,.1)}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font:400 15px/1.5 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+.wrap{max-width:980px;margin:0 auto;padding:48px 24px 96px}
+.eyebrow{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--mute);font-weight:600}
+h1{font:800 clamp(34px,6vw,56px)/1.02 Fraunces,serif;letter-spacing:-.02em;margin:10px 0 14px}
+.lede{color:var(--mute);max-width:620px}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:32px 0 40px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px}
+.stat b{display:block;font:800 30px/1 Fraunces,serif;font-variant-numeric:tabular-nums}
+.stat span{font-size:12px;color:var(--mute)}
+h2{font:600 22px/1.2 Fraunces,serif;margin:40px 0 14px}
+.q{background:var(--accT);border-radius:14px;padding:16px 18px;margin-bottom:10px}
+.q p{font-weight:500;margin-bottom:8px}
+.q textarea{width:100%;border:1px solid var(--line);border-radius:10px;padding:10px;font:inherit;min-height:44px;resize:vertical;background:#fff}
+textarea:focus{outline:none;border-color:var(--acc);box-shadow:0 0 0 3px var(--accT)}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}
+.chip{border:1px solid var(--line);background:#fff;border-radius:99px;padding:7px 14px;font:500 13px Inter;cursor:pointer;transition:.15s}
+.chip:hover{border-color:#cfc8bb}.chip.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+.row{display:grid;grid-template-columns:28px 84px 1fr auto;gap:16px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px;margin-bottom:10px;transition:.2s}
+.row.lead{border-color:var(--acc);box-shadow:0 0 0 3px var(--accT)}
+.row.skip{opacity:.45}
+.rank{font:800 18px Fraunces,serif;color:var(--mute);text-align:center}
+.cov{width:84px;height:112px;border-radius:10px;object-fit:cover;background:#eee;display:block}
+.brand{display:inline-block;font-size:11px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--acc);background:var(--accT);padding:3px 8px;border-radius:6px;margin-bottom:6px}
+.title{font-weight:600;font-size:16px}
+.meta{font-size:12.5px;color:var(--mute);margin-top:2px}
+.bar{height:5px;background:var(--line);border-radius:9px;margin-top:10px;overflow:hidden}.bar i{display:block;height:100%;background:var(--acc);border-radius:9px}
+.note{width:100%;margin-top:10px;border:1px solid var(--line);border-radius:9px;padding:7px 10px;font:inherit;font-size:13px}
+.note:focus{outline:none;border-color:var(--acc);box-shadow:0 0 0 3px var(--accT)}
+.right{text-align:right;display:flex;flex-direction:column;align-items:flex-end;gap:10px}
+.views{font:800 24px/1 Fraunces,serif;font-variant-numeric:tabular-nums}
+.views small{display:block;font:500 11px Inter;color:var(--mute);margin-top:4px}
+.seg{display:flex;border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.seg button{border:0;background:#fff;padding:7px 11px;font:500 12.5px Inter;cursor:pointer;color:var(--mute);transition:.15s}
+.seg button:hover{background:#f3f0ea}
+.seg button.on[data-v=lead]{background:var(--acc);color:#fff}.seg button.on[data-v=use]{background:var(--ink);color:#fff}.seg button.on[data-v=skip]{background:#d9d3c8;color:var(--ink)}
+a.watch{font-size:12.5px;color:var(--ink);font-weight:500;text-decoration:none;border-bottom:1px solid var(--line)}
+a.watch:hover{border-color:var(--ink)}
+.list{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:6px 18px}
+.li{display:flex;justify-content:space-between;gap:12px;padding:12px 0;border-bottom:1px solid var(--line);align-items:center}.li:last-child{border:0}
+.li span{color:var(--mute);font-size:13px}
+.bar2{position:sticky;bottom:16px;margin-top:32px;display:flex;justify-content:center}
+.copy{background:var(--ink);color:#fff;border:0;border-radius:99px;padding:14px 26px;font:600 14px Inter;cursor:pointer;box-shadow:0 10px 30px rgba(0,0,0,.18);transition:.15s}
+.copy:hover{transform:translateY(-1px)}.copy:active{transform:none}
+.film{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px;margin-bottom:8px}
+.film video{width:100%;border-radius:10px;display:block;background:#000}
+.film p{font-size:13px;color:var(--mute);margin-top:10px}
+.foot{font-size:12px;color:var(--mute);margin-top:28px}
+@media(max-width:640px){
+ .wrap{padding:32px 14px 90px}
+ .stats{grid-template-columns:repeat(3,1fr);gap:8px}.stat{padding:12px}.stat b{font-size:20px}.stat span{font-size:11px}
+ .row{grid-template-columns:64px 1fr;gap:12px;padding:12px}
+ .rank{display:none}.cov{width:64px;height:86px}
+ .right{grid-column:1/-1;flex-direction:row;justify-content:space-between;align-items:center}
+ .views{font-size:20px;text-align:left}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="eyebrow">Brand deck · proof section</div>
+  <h1>Your past brand work, ranked.</h1>
+  <p class="lede">Every brand video with numbers, highest first, 1win left out. Mark each one Lead, Use or Skip and add notes; it saves on this device. Hit "Copy my picks" at the bottom and paste it to me.</p>
+
+  <div class="stats">
+    <div class="stat"><b>10M+</b><span>DJI paid campaign views</span></div>
+    <div class="stat"><b>2.47M</b><span>Everest x Fanatics</span></div>
+    <div class="stat"><b>4.4M</b><span>Top single video</span></div>
+  </div>
+
+  <h2>Replacing the Jordan film</h2>
+  <div class="film"><video src="video/insta360-x5-cut-v1.mp4" poster="video/poster.jpg" controls playsinline preload="metadata"></video>
+  <p>Draft: Insta360 X5 launch film cut down to the shots that look like you (19 s). Tell me any shot that isn't you and I'll swap it.</p>
+  <textarea class="note" data-k="film" placeholder="Notes on the cut"></textarea></div>
+
+  <h2>Two quick questions</h2>
+  <div class="q"><p>Was the CALLIE3 eSIM reel (Sep 2025, 558K) for Airalo?</p><textarea data-k="q1" placeholder="Your answer"></textarea></div>
+  <div class="q"><p>Was Alpacas of Montana (Oct 2025, 765K) a paid deal?</p><textarea data-k="q2" placeholder="Your answer"></textarea></div>
+
+  <h2>Videos with numbers</h2>
+  <div class="filters" id="filters"></div>
+  <div id="rows"></div>
+
+  <h2>Long-term partners (older posts, no view data)</h2>
+  <div class="list" id="partners"></div>
+
+  <div class="bar2"><button class="copy" id="copy">Copy my picks</button></div>
+  <p class="foot">Views are Instagram only, from your Meta export up to 5 Dec 2026. The three Osmo 360 numbers are the verified figures from the DJI recap (July). Facebook views would add more on top.</p>
+</div>
+<script>
+const V=[
+ {id:"DdqJVtpStny",b:"DJI Osmo Action",t:"Sunset helicopter skydive",v:4400419,d:"23 Sep 2026",k:"#osmomotion, rewarded by DJI"},
+ {id:"DY2DdquhTQr",b:"Fanatics Collect",t:"Everest skydive card break, 23,000 ft",v:2469762,d:"27 May 2026",k:"Break'n Bad sponsored, Fanatics collab post"},
+ {id:"DYQCYeyBk_n",b:"DJI Osmo Nano",t:"The review: my tiny action cam",v:2215774,d:"12 May 2026",k:"Paid campaign"},
+ {id:"balloon",u:"Da71or-R6tS",b:"DJI Osmo 360",t:"Hot air balloon jump",v:2044528,d:"18 Jul 2026",k:"Paid campaign"},
+ {id:"DWip4RugQOh",b:"DJI Osmo Nano",t:"Into the dunes",v:1784081,d:"31 Mar 2026",k:"Paid campaign"},
+ {id:"DW9r57DEdpt",b:"DJI Osmo Nano",t:"Sunset motorbike",v:1716437,d:"10 Apr 2026",k:"Paid campaign"},
+ {id:"DdSzgPHKVlJ",b:"DJI Osmo Action",t:"First jump in Australia",v:1410371,d:"14 Sep 2026",k:"#osmomotion"},
+ {id:"helijump",u:"DbLmXvlRmc3",b:"DJI Osmo 360",t:"Helicopter jump",v:1064297,d:"24 Jul 2026",k:"Paid campaign"},
+ {id:"paratrike",u:"DZtYmTTt-Zl",b:"DJI Osmo 360",t:"Para trike over the ocean",v:865744,d:"17 Jun 2026",k:"Paid campaign"},
+ {id:"DdTW6JeBZqv",b:"DJI Osmo Action",t:"Australia, second angle",v:859895,d:"15 Sep 2026",k:"#osmomotion"},
+ {id:"DPeMnV5im21",b:"Alpacas of Montana",t:"Officially obsessed",v:765460,d:"6 Oct 2025",k:"Apparel"},
+ {id:"DdiXpOhqtxO",b:"DJI Osmo Action",t:"Best friend's first heli skydive",v:578300,d:"20 Sep 2026",k:"#osmomotion (a second cut has 547K)"},
+ {id:"DOLy7yHDUeK",b:"eSIM (Airalo?)",t:"eSIM reel, code CALLIE3",v:557741,d:"4 Sep 2025",k:"To confirm"},
+ {id:"DJ9ZCEatFf_",b:"Insta360 X5",t:"Adventure just hits better",v:444427,d:"22 May 2025",k:"Global X5 launch"},
+ {id:"DJHgYgyq8-f",b:"Insta360 X5",t:"Somewhere deep in the Alps",v:417440,d:"1 May 2025",k:"Global X5 launch"},
+ {id:"DfFvS4VB432",b:"DJI Osmo 360",t:"Pure joy at 8,000 ft",v:241262,d:"29 Oct 2026",k:"#djiosmo360II"},
+ {id:"Dg0foZJN0ew",b:"Roamless eSIM",t:"Landed already connected",v:0,d:"11 Dec 2026",k:"Paid, too new for numbers"}
+];
+const P=[["Lexar","2+ years, #shotonlexar"],["Relais & Châteaux","2+ years, incl. Triple Creek Ranch"],["Royal Caribbean","Alaska campaign"],["Insta360","Featured creator, X5 global launch film"],["Hotels and lodges","Camaya Bali, Hotel Makanda, Guayabo Lodge..."]];
+const S=JSON.parse(localStorage.getItem("bw")||"{}");const save=()=>localStorage.setItem("bw",JSON.stringify(S));
+const max=V[0].v,fmt=n=>n?n.toLocaleString("en-US"):"New";
+let F="All";
+function draw(){
+ const brands=["All",...new Set(V.map(x=>x.b.split(" (")[0].replace(/ (Nano|360|Action|X5)$/,"")))];
+ filters.innerHTML=brands.map(b=>`<button class="chip ${b==F?"on":""}" data-f="${b}">${b}</button>`).join("");
+ rows.innerHTML=V.map((x,i)=>{const s=(S[x.id]||{}).s||"";if(F!="All"&&!x.b.startsWith(F))return"";
+ const link="https://www.instagram.com/reel/"+(x.u||x.id)+"/";
+ return `<div class="row ${s}" data-id="${x.id}"><div class="rank">${i+1}</div><img class="cov" src="img/${x.id}.jpg" alt="" loading="lazy">
+ <div><span class="brand">${x.b}</span><div class="title">${x.t}</div><div class="meta">${x.d} · ${x.k}</div>
+ ${x.v?`<div class="bar"><i style="width:${(x.v/max*100).toFixed(1)}%"></i></div>`:""}
+ <input class="note" placeholder="Note" value="${((S[x.id]||{}).n||"").replace(/"/g,"&quot;")}"></div>
+ <div class="right"><div class="views">${fmt(x.v)}<small>${x.v?"views":"posted 11 Dec"}</small></div>
+ <div class="seg">${["lead","use","skip"].map(v=>`<button data-v="${v}" class="${s==v?"on":""}">${v[0].toUpperCase()+v.slice(1)}</button>`).join("")}</div>
+ <a class="watch" href="${link}" target="_blank" rel="noopener">Watch</a></div></div>`}).join("");
+}
+partners.innerHTML=P.map(p=>`<div class="li"><b>${p[0]}</b><span>${p[1]}</span></div>`).join("");
+filters.onclick=e=>{const b=e.target.closest("[data-f]");if(b){F=b.dataset.f;draw()}};
+rows.onclick=e=>{const b=e.target.closest(".seg button");if(!b)return;const id=b.closest(".row").dataset.id;S[id]=S[id]||{};S[id].s=S[id].s==b.dataset.v?"":b.dataset.v;save();draw()};
+rows.oninput=e=>{if(!e.target.classList.contains("note"))return;const id=e.target.closest(".row").dataset.id;S[id]=S[id]||{};S[id].n=e.target.value;save()};
+document.querySelectorAll(".q textarea,.film textarea").forEach(t=>{t.value=S[t.dataset.k]||"";t.oninput=()=>{S[t.dataset.k]=t.value;save()}});
+copy.onclick=async()=>{const L=[];["lead","use","skip"].forEach(g=>{const xs=V.filter(x=>(S[x.id]||{}).s==g);if(xs.length)L.push(g.toUpperCase()+":\n"+xs.map(x=>"- "+x.b+", "+x.t+((S[x.id]||{}).n?" ("+S[x.id].n+")":"")).join("\n"))});
+ V.filter(x=>!(S[x.id]||{}).s&&(S[x.id]||{}).n).forEach(x=>L.push("NOTE "+x.b+", "+x.t+": "+S[x.id].n));
+ if(S.film)L.push("X5 cut: "+S.film);if(S.q1)L.push("Airalo? "+S.q1);if(S.q2)L.push("Alpacas paid? "+S.q2);
+ const txt=L.join("\n\n")||"No picks yet";
+ try{await navigator.clipboard.writeText(txt)}catch(e){const t=document.createElement("textarea");t.value=txt;document.body.append(t);t.select();document.execCommand("copy");t.remove()}
+ copy.textContent="Copied, paste it to Becca";setTimeout(()=>copy.textContent="Copy my picks",2500)};
+draw();
+</script>
+</body>
+</html>
